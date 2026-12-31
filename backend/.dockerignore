@@ -1,0 +1,48 @@
+# Build artifacts
+target/
+*.jar
+
+# Version control
+.git
+.gitignore
+.gitattributes
+
+# IDE and editor files
+.vscode/
+.idea/
+*.iml
+*.swp
+
+# Maven wrapper (we use the one in the build image)
+.mvn/
+mvnw
+mvnw.cmd
+
+# CI/CD and Kubernetes configs
+.gitlab-ci.yml
+Jenkinsfile
+k8s/
+
+# Monitoring config
+grafana/
+prometheus/
+alloy/
+nginx/
+
+# Documentation
+*.md
+LICENSE
+
+# Docker & compose files (prevent recursive copy)
+Dockerfile
+docker-compose.yml
+.dockerignore
+.env*
+
+# Logs and temp files
+logs/
+var/
+*.log
+
+# Local Maven repo cache
+.m2/

@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+/**
+ * EduCore Design System
+ * 40px/80px grid elements, Deep Navy & Electric Blue
+ */
+@theme {
+  /* ── Colors ──────────────────────────────────────────────────── */
+  --color-primary: #1A237E;
+  --color-primary-light: #E8EAF6;
+  --color-primary-dark: #121858;
+  
+  --color-accent: #2979FF;
+  --color-accent-light: #E3F2FD;
+  --color-accent-dark: #1565C0;
+
+  --color-background-light: #F5F7FA;
+  --color-background-dark: #101622;
+
+  --color-surface: #ffffff;
+  --color-surface-gray: #F5F7FA;
+
+  /* ── Typography ──────────────────────────────────────────────── */
+  --font-family-sans: "Inter", "Roboto", sans-serif;
+  --font-family-display: "Inter", sans-serif;
+
+  /* ── Transitions ─────────────────────────────────────────────── */
+  --transition-standard: 200ms ease-in-out;
+}
+
+/* ── Global Base Styles ──────────────────────────────────────── */
+body {
+  font-family: "Lexend", "Inter", sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #F8FAFC;
+  color: #0F172A;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1 { font-family: "Lexend", sans-serif; font-size: 2rem; font-weight: 700; }
+h2 { font-family: "Lexend", sans-serif; font-size: 1.5rem; font-weight: 600; }
+p { font-family: "Lexend", sans-serif; font-size: 1rem; font-weight: 400; }
+span, label, input, button { font-family: "Lexend", sans-serif; }
+
+/* ── Interactive Elements ─────────────────────────────────────── */
+button, 
+a, 
+.transition-standard {
+  transition: all 0.2s ease-in-out;
+}
+
+/* ── Custom Scrollbar ────────────────────────────────────────── */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 10px;
+}
+
+.custom-scrollbar:hover::-webkit-scrollbar-thumb {
+  background: #94A3B8;
+}
+
+/* ── Utility: Active Nav ─────────────────────────────────────── */
+.nav-active {
+  background-color: rgba(41, 121, 255, 0.1);
+  color: #2979FF !important;
+}
+
+/* ── Toast Animations ─────────────────────────────────────────── */
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(1.5rem); }
+  to   { opacity: 1; transform: translateX(0); }
+}
